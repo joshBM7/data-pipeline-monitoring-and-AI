@@ -1,0 +1,92 @@
+titre,prix,annee,ville,marque,modele
+SEAT  Ateca,350000,2023.0,Casablanca,Seat,ATECA
+KIA  Ceed,169000,2020.0,Casablanca,Kia,CEED
+CUPRA  Formentor,410000,2025.0,Casablanca,Cupra,FORMENTOR
+LAND-ROVER  Range rover velar,340000,2018.0,Casablanca,Land-rover,RANGE
+KIA  Picanto,115000,2022.0,Agadir,Kia,PICANTO
+JEEP  Renegade,220000,2023.0,Casablanca,Jeep,RENEGADE
+JEEP  Renegade,225000,2024.0,Casablanca,Jeep,RENEGADE
+JEEP  Compass,229000,2020.0,Casablanca,Jeep,COMPASS
+ALFA-ROMEO  Giulia,339000,2024.0,Casablanca,Alfa-romeo,GIULIA
+FORD  Kuga,225000,2021.0,Casablanca,Ford,KUGA
+RENAULT  Express,159900,2023.0,Casablanca,Renault,EXPRESS
+JEEP  Renegade,229000,2024.0,Casablanca,Jeep,RENEGADE
+KIA  Sorento,345000,2021.0,Casablanca,Kia,SORENTO
+TOYOTA  Corolla,185000,2021.0,Casablanca,Toyota,COROLLA
+MINI  Countryman,170000,2015.0,Casablanca,Mini,COUNTRYMAN
+LEXUS  Nx,315000,2021.0,Casablanca,Lexus,NX
+DACIA  Duster,169000,2021.0,Agadir,Dacia,DUSTER
+ALFA-ROMEO  Giulietta,175000,2018.0,Agadir,Alfa-romeo,GIULIETTA
+DACIA  Logan,139000,2022.0,Agadir,Dacia,LOGAN
+HYUNDAI  Accent,155000,2021.0,Agadir,Hyundai,ACCENT
+VOLKSWAGEN  Touareg,345000,2019.0,Agadir,Volkswagen,TOUAREG
+DACIA  Sandero,139000,2022.0,Agadir,Dacia,SANDERO
+DACIA  Sandero,149000,2023.0,Agadir,Dacia,SANDERO
+Voitures d'occasion premium,268000,2019.0,Autre,Mercedes,VOITURES
+"HONDA  Cr-v							
+								2.0",143000,2014.0,Casablanca,Honda,"CR-V							
+								2.0"
+"MG  Mg 3							
+								1.4",479000,2016.0,Casablanca,Mg,"3							
+								1.4"
+VOLKSWAGEN  Passat,39000,2002.0,Casablanca,Volkswagen,PASSAT
+"VOLVO  S60							
+								2.0",99000,2014.0,Casablanca,Volvo,"S60							
+								2.0"
+"SUBARU  Legacy							
+								2.0",69000,2010.0,Casablanca,Subaru,"LEGACY							
+								2.0"
+"AUDI  Q5							
+								3.0",115000,2010.0,Casablanca,Audi,"Q5							
+								3.0"
+"TOYOTA  Highlander							
+								Xle",660000,2025.0,Casablanca,Toyota,"HIGHLANDER							
+								XLE"
+"VOLVO  Xc60							
+								2.0",124000,2014.0,Casablanca,Volvo,"XC60							
+								2.0"
+RENAULT  Clio,260000,2025.0,Tetouan,Renault,CLIO
+MERCEDES-BENZ  Classe s,200000,1999.0,Marrakech,Mercedes,-BENZ  CLASSE
+LAND-ROVER  Range rover evoque,460000,2023.0,Casablanca,Land-rover,RANGE
+VOLKSWAGEN  Touareg,650000,2025.0,Casablanca,Volkswagen,TOUAREG
+MINI  Cooper,160000,2018.0,Casablanca,Mini,COOPER
+MASERATI  Levante,340000,2018.0,Casablanca,Maserati,LEVANTE
+MERCEDES-BENZ  Classe a,715000,2024.0,Casablanca,Mercedes,-BENZ  CLASSE
+Voitures d'occasion premium,265000,2025.0,Autre,Renault,VOITURES
+OPEL  Insignia,170000,2018.0,Casablanca,Opel,INSIGNIA
+ALFA-ROMEO  Giulia,345000,2023.0,Casablanca,Alfa-romeo,GIULIA
+HYUNDAI  Autre,182000,2023.0,Casablanca,Hyundai,AUTRE
+JAGUAR  Xe,220000,2018.0,Casablanca,Jaguar,XE
+RENAULT  Kadjar,178000,2017.0,Casablanca,Renault,KADJAR
+RENAULT  Arkana,275000,2024.0,Casablanca,Renault,ARKANA
+BMW  Serie 1,1292700,2022.0,Casablanca,BMW,SERIE
+KIA  Niro,249000,2024.0,Casablanca,Kia,NIRO
+TOYOTA  Corolla,207000,2022.0,Casablanca,Toyota,COROLLA
+MINI  Countryman,159000,2016.0,Casablanca,Mini,COUNTRYMAN
+BMW  X1,1273900,2019.0,Casablanca,BMW,X1
+LAND-ROVER  Range rover evoque,347000,2019.0,Casablanca,Land-rover,RANGE
+"MERCEDES-BENZ  Classe e							
+								Prestige",119000,2013.0,Casablanca,Mercedes,-BENZ  CLASSE
+"VOLVO  Xc60							
+								Prestige",124000,2014.0,Casablanca,Volvo,"XC60							
+								PRESTIGE"
+Voitures d'occasion premium,159000,2024.0,Autre,Renault,VOITURES
+Voitures d'occasion premium,750000,2018.0,Autre,Dacia,VOITURES
+Voitures d'occasion premium,229000,2021.0,Autre,Dacia,VOITURES
+DACIA Duster,145000,2026.0,Berrechid,Dacia,DUSTER
+HYUNDAI Tucson,195000,2018.0,Rabat,Hyundai,TUCSON
+LAND ROVER Range Rover Velar,420000,2019.0,Casablanca,Land,ROVER
+TOYOTA Yaris,183000,2021.0,Marrakech,Toyota,YARIS
+RENAULT Kadjar,180000,2018.0,Rabat,Renault,KADJAR
+Autre,20000,2020.0,Rabat,Ford,AUTRE
+FORD Kuga,115000,2013.0,Salé,Ford,KUGA
+MERCEDES CLA Coupé,440000,2021.0,Agadir,Mercedes,CLA
+DACIA Sandero Streetway,125000,2024.0,Casablanca,Dacia,SANDERO
+TOYOTA Verso,78000,2008.0,Casablanca,Toyota,VERSO
+DACIA Sandero Streetway,165000,2024.0,El Jadida,Dacia,SANDERO
+Suzuki Swift,143000,2024.0,Casablanca,Suzuki,SWIFT
+Citroën Ami,49000,2023.0,Casablanca,Citroen,CITROËN
+Alfa Romeo Stelvio,359000,2022.0,Casablanca,Alfa,ROMEO
+Renault Megane,270000,2023.0,Casablanca,Renault,MEGANE
+Jeep Compass,345000,2025.0,Casablanca,Jeep,COMPASS
+Citroën C5,265000,2024.0,Casablanca,Citroen,CITROËN

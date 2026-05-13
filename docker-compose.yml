@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:15
+    container_name: pfa_auto_db
+    environment:
+      POSTGRES_USER: emsi_user
+      POSTGRES_PASSWORD: emsi_password
+      POSTGRES_DB: maroc_auto_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
